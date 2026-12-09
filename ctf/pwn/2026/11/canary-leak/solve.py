@@ -8,7 +8,7 @@ context.log_level = 'debug'
 context.binary = exe
 context.terminal = ['tmux', 'splitw', '-h']
 host = '34.170.146.252'
-port = 37891
+port = 7493
 
 gdbscript = '''
 b *main
