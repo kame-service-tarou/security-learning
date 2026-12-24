@@ -1,0 +1,14 @@
+services:
+  level1:
+    build: ./level1
+    container_name: ret2libc-level1
+    ports:
+      - "10001:1337"
+    restart: unless-stopped
+
+  level2:
+    build: ./level2
+    container_name: ret2libc-level2
+    ports:
+      - "10002:1337"
+    restart: unless-stopped

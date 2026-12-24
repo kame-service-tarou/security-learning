@@ -1,0 +1,5 @@
+CLPWN{html_c0mm3nt_0ut_1s_r34d4bl3}
+CLPWN{ch3ck_l0ad3d_js_f1l3s}
+CLPWN{h3ad3r_is_alw4ys_v1s1bl3}
+flag=CLPWN{r0b0ts_txt_1s_4ls0_v1s1bl3}
+flag=CLPWN{d0nt_l34v3_s3cr3ts_1n_publ1c}
