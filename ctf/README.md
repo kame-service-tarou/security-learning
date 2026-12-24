@@ -1,6 +1,6 @@
 # 解いた問題のwriteup書きます！
 ## 目次
-・[misk](./misk/)
+・[misk](./misc/)
 
 ・[pwn](./pwn/)
 
