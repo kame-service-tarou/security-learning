@@ -4,11 +4,11 @@ from pwn import *
 
 exe = ELF("./chall_patched")
 
-context.log_level = 'debug'
+context.log_level = 'info'
 context.binary = exe
 context.terminal = ['tmux', 'splitw', '-h']
 host = '34.170.146.252'
-port = 7493
+port = '14825'
 
 gdbscript = '''
 b *main
